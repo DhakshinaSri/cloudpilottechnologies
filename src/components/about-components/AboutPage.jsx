@@ -165,7 +165,7 @@ export default function About() {
                 key={index}
                 variants={itemVariants}
                 whileHover={{ scale: 1.015, y: -2 }}
-                className={`group relative border border-slate-100 p-6 rounded-2xl bg-white shadow-sm transition-all duration-300 hover:shadow-md hover:border-[#0D75D6]/30 flex flex-col justify-between min-h-[160px] ${sizeClass}`}
+                className={`group relative border border-slate-100 p-6 rounded-2xl bg-white shadow-sm transition-all duration-300 hover:shadow-md hover:border-[#0D75D6]/30 flex flex-col justify-between min-h-40 ${sizeClass}`}
               >
 
                 <div className="space-y-2">
